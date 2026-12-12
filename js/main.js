@@ -59,8 +59,21 @@ function filterUsers(list, query) {
   );
 }
 
-searchEl.addEventListener("input", () => {
-  render(filterUsers(users, searchEl.value));
-});
+const sortEl = document.getElementById("sort");
 
-render(users);
+function sortUsers(list, order) {
+  const sorted = [...list];
+  sorted.sort((a, b) => a.name.localeCompare(b.name));
+  if (order === "desc") sorted.reverse();
+  return sorted;
+}
+
+function update() {
+  const filtered = filterUsers(users, searchEl.value);
+  render(sortUsers(filtered, sortEl.value));
+}
+
+searchEl.addEventListener("input", update);
+sortEl.addEventListener("change", update);
+
+update();
