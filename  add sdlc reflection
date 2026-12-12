@@ -1,0 +1,11 @@
+[33m8a23e3f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m docs: add readme with live link and sdlc
+[33m3d0bd01[m fix: restore stylesheet and scripts
+[33m1e69cac[m fix: restore stylesheet and load main.js as module
+[33me30de01[m ci: add github actions workflow
+[33m4c2ffb7[m chore: add eslint and prettier
+[33meeef650[m test: add 4 filter tests with node:test
+[33m0d6311e[m refactor: move filter logic to js/filter.js
+[33m311b15f[m Merge pull request #4 from KananGuliyev06/feat/sorting
+[33mfdc2199[m[33m ([m[1;31morigin/feat/sorting[m[33m, [m[1;32mfeat/sorting[m[33m)[m feat: sort users by name
+[33m7956f37[m feat: add sort dropdown to page
+[33me51d106[m feat: initial user directory project

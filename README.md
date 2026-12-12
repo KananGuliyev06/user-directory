@@ -22,3 +22,13 @@ https://KananGuliyev06.github.io/user-directory/
 - **Testing:** 4 unit tests for `js/filter.js` using `node:test`.
 - **Deployment:** GitHub Pages.
 - **Maintenance:** ESLint, Prettier and a GitHub Actions workflow that runs lint and tests on every push.
+
+## Reflection
+
+**Which SDLC phase was the hardest for me, and why?**
+
+The hardest phase for me was Deployment. My page worked in VS Code, but after
+pushing, the live site showed no user cards. I had never used browser DevTools,
+so I had to learn to read console errors. The problem was that my script was
+not loaded as a module and one file was empty. It taught me to always test the
+live link, not only my local version.
