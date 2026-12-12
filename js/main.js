@@ -1,3 +1,5 @@
+import { filterUsers } from "./filter.js";
+
 const users = [
   { name: "Aysel Mammadova", email: "aysel.m@example.com", city: "Baku" },
   { name: "Kamran Aliyev", email: "kamran.a@example.com", city: "Ganja" },
@@ -47,17 +49,6 @@ function render(items) {
   countEl.textContent = `${items.length} of ${users.length} users`;
 }
 
-// Filter logic (later you will move this to js/filter.js)
-function filterUsers(list, query) {
-  const q = query.trim().toLowerCase();
-  if (!q) return list;
-  return list.filter(
-    (u) =>
-      u.name.toLowerCase().includes(q) ||
-      u.email.toLowerCase().includes(q) ||
-      u.city.toLowerCase().includes(q)
-  );
-}
 
 const sortEl = document.getElementById("sort");
 
