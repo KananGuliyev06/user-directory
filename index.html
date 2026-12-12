@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Directory</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <h1>User Directory</h1>
+        <p class="sub">Find people by name, email or city.</p>
+      </header>
+
+      <div class="controls">
+        <label for="search" class="visually-hidden">Search users</label>
+        <input id="search" type="search" placeholder="Search users..." autocomplete="off" />
+        <span id="count" class="count"></span>
+      </div>
+
+      <ul id="user-list" class="list"></ul>
+      <p id="empty" class="empty" hidden>No users match your search. Try a different name.</p>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
