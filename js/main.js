@@ -17,6 +17,7 @@ const users = [
 
 const listEl = document.getElementById("user-list");
 const searchEl = document.getElementById("search");
+const sortEl = document.getElementById("sort");
 const emptyEl = document.getElementById("empty");
 const countEl = document.getElementById("count");
 
@@ -48,8 +49,6 @@ function render(items) {
   emptyEl.hidden = items.length !== 0;
   countEl.textContent = `${items.length} of ${users.length} users`;
 }
-
-const sortEl = document.getElementById("sort");
 
 function sortUsers(list, order) {
   const sorted = [...list];
