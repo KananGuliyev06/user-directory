@@ -49,7 +49,6 @@ function render(items) {
   countEl.textContent = `${items.length} of ${users.length} users`;
 }
 
-
 const sortEl = document.getElementById("sort");
 
 function sortUsers(list, order) {

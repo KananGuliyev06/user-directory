@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -15,17 +15,24 @@
 
       <div class="controls">
         <label for="search" class="visually-hidden">Search users</label>
-        <input id="search" type="search" placeholder="Search users..." autocomplete="off" />
-          <label for="sort" class="visually-hidden">Sort users</label>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search users..."
+          autocomplete="off"
+        />
+        <label for="sort" class="visually-hidden">Sort users</label>
         <select id="sort">
-         <option value="asc">Name A-Z</option>
-        <option value="desc">Name Z-A</option>
+          <option value="asc">Name A-Z</option>
+          <option value="desc">Name Z-A</option>
         </select>
         <span id="count" class="count"></span>
       </div>
 
       <ul id="user-list" class="list"></ul>
-      <p id="empty" class="empty" hidden>No users match your search. Try a different name.</p>
+      <p id="empty" class="empty" hidden>
+        No users match your search. Try a different name.
+      </p>
     </main>
 
     <script src="js/main.js"></script>

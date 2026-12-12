@@ -5,6 +5,6 @@ export function filterUsers(list, query) {
     (u) =>
       u.name.toLowerCase().includes(q) ||
       u.email.toLowerCase().includes(q) ||
-      u.city.toLowerCase().includes(q)
+      u.city.toLowerCase().includes(q),
   );
 }
